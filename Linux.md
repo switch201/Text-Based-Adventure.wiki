@@ -36,3 +36,7 @@ dotnet run --project "Text Based Adventure.csproj"
 ```
 
 Follow the on-screen directions. Type `help action` to get some help.  
+
+#### Publish  
+
+You can use a tool such as [`dotnet-warp`](https://github.com/Hubert-Rybak/dotnet-warp) to pack this .NET Core project into a single executable file.  
