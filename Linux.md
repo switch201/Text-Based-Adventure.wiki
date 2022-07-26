@@ -1,8 +1,6 @@
-## Running Text-Based-Adventure in Linux  
-
 How to install and run the game on Debian 11.  
 
-### Install dependencies  
+## Install dependencies  
 
 Install [dotnet](https://docs.microsoft.com/en-us/dotnet/core/install/linux-debian) using the following commands:  
 
@@ -29,7 +27,7 @@ This game currently requires the aspnetcore-runtime-3.1:
 sudo apt-get install -y aspnetcore-runtime-3.1
 ```
 
-### Run the game  
+## Run the game  
 
 ```bash
 dotnet run --project "Text Based Adventure.csproj"
@@ -37,6 +35,6 @@ dotnet run --project "Text Based Adventure.csproj"
 
 Follow the on-screen directions. Type `help action` to get some help.  
 
-### Publish  
+## Publish  
 
 You can use a tool such as [`dotnet-warp`](https://github.com/Hubert-Rybak/dotnet-warp) to pack this .NET Core project into a single executable file.  
