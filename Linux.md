@@ -1,5 +1,9 @@
 How to install, run, and publish the game on Debian 11.  
 
+## Clone  
+
+Clone the source code repository.  
+
 ## Install dependencies  
 
 Install [dotnet](https://docs.microsoft.com/en-us/dotnet/core/install/linux-debian) using the following commands:  
