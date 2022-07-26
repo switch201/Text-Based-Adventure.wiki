@@ -1,4 +1,4 @@
-How to install and run the game on Debian 11.  
+How to install, run, and publish the game on Debian 11.  
 
 ## Install dependencies  
 
